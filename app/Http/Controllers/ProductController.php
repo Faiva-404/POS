@@ -10,17 +10,14 @@ class ProductController extends Controller
     {
         return view('category.food');
     }
-
     public function beautyHealth()
     {
         return view('category.beauty');
     }
-
     public function homeCare()
     {
         return view('category.homecare');
     }
-
     public function babyKid()
     {
         return view('category.babykid');
